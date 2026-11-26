@@ -26,5 +26,5 @@ dart run pubspec_version_tool get --only-build-number
 Update the version in pubspec.yaml.
 
 ```bash
-dart run pubspec_version_tool set 1.0.0-42
+dart run pubspec_version_tool set 1.2.0+44
 ```

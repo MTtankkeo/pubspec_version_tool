@@ -40,7 +40,7 @@ class GetCommand extends Command {
     final version = pubspec["version"] as String;
 
     // Split into version name and build number.
-    final parts = version.split("-");
+    final parts = version.split("+");
     final versionName = parts.isNotEmpty ? parts[0] : "";
     final buildNumber = parts.length > 1 ? parts[1] : "";
 
